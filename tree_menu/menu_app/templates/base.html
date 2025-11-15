@@ -1,13 +1,16 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
     <title>Tree Menu</title>
-    {% load static %}
-    <link rel="stylesheet" href="{% static 'css/menu.css' %}">
 </head>
 <body>
-    <h1>Welcome</h1>
+
     {% load draw_menu %}
-    {% draw_menu 'main_menu' %}
+
+    <!-- Example: render one or several menus -->
+    {% draw_menu "main_menu" %}
+    {% draw_menu "second_menu" %}
+
 </body>
 </html>
