@@ -27,7 +27,7 @@ A reusable Django application that stores hierarchical menus in the database and
 ## Installation
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/mayldute/django_tree_menu
 cd django-tree-menu
 uv sync --dev
 cp .env.example .env
@@ -49,10 +49,21 @@ uv sync --dev --group postgres
 Then set in `.env`:
 
 ```env
-DB_ENGINE=postgresql
+# ==========================================================
+# Django
+# ==========================================================
+
+DEBUG=True
+SECRET_KEY=your-secret-key
+ALLOWED_HOSTS=localhost,127.0.0.1
+
+# ==========================================================
+# Database (PostgreSQL)
+# ==========================================================
+
 DB_NAME=tree_menu
 DB_USER=postgres
-DB_PASSWORD=postgres
+DB_PASS=postgres
 DB_HOST=localhost
 DB_PORT=5432
 ```
