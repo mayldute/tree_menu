@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Django Tree Menu</title>
+    <style>
+        body { font-family: sans-serif; margin: 2rem; }
+        ul { list-style: none; padding-left: 1.25rem; }
+        .menu-level-0 { padding-left: 0; }
+        .menu-item { margin: 0.4rem 0; }
+        .menu-item > a { color: #333; text-decoration: none; }
+        .menu-item.active > a { font-weight: 700; text-decoration: underline; }
+    </style>
+</head>
+<body>
+    {% load draw_menu %}
+    <h1>Django Tree Menu</h1>
+    <p>Create a menu named <code>main_menu</code> in Django admin.</p>
+    {% draw_menu "main_menu" %}
+</body>
+</html>
